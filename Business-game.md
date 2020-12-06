@@ -42,7 +42,7 @@
 
 #### 1.4.1 [репозиторий](https://github.com/stankin/oop-app/projects/5)
 
-#### 1.4.2 [landing page](https://github.com/stankin/oop-app/tree/master/%D0%BC%D0%B8%D0%BB%D0%B5%D0%BD%D1%87%D0%B8%D0%BA%D0%B8)
+#### 1.4.2 [landing page](https://vk.com/away.php?utf=1&to=https%3A%2F%2Fgithub.com%2Fstankin%2Foop-app%2Ftree%2Fmaster%2Fmilenchiki)
 
 #### 1.4.3 [пользовательская история (ссылка на issue)]() 
 - **Кто**:  все студенты потока
