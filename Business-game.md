@@ -40,7 +40,7 @@
 
 ### 1.4 Задача
 
-#### 1.4.1 [репозиторий](https://github.com/stankin/oop-app/projects/5)
+#### 1.4.1 [репозиторий](https://vk.com/away.php?to=https%3A%2F%2Fgithub.com%2Fstankin%2Foop-app%2Fprojects%2F5&cc_key=)
 
 #### 1.4.2 [landing page](https://vk.com/away.php?utf=1&to=https%3A%2F%2Fgithub.com%2Fstankin%2Foop-app%2Ftree%2Fmaster%2Fmilenchiki)
 
