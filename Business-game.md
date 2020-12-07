@@ -44,7 +44,7 @@
 
 #### 1.4.2 [landing page](https://vk.com/away.php?utf=1&to=https%3A%2F%2Fgithub.com%2Fstankin%2Foop-app%2Ftree%2Fmaster%2Fmilenchiki)
 
-#### 1.4.3 [пользовательская история (ссылка на issue)]() 
+#### 1.4.3 [пользовательская история (ссылка на issue)](https://vk.com/away.php?to=https%3A%2F%2Fgithub.com%2Fstankin%2Foop-app%2Fissues&cc_key=) 
 - **Кто**:  все студенты потока
 - **Роль**: студент
 - **Хочу**: получить калькулятор
