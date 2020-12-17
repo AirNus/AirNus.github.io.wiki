@@ -19,6 +19,6 @@
 ![none](https://github.com/AirNus/AirNus.github.io/blob/master/busgame/PushStartCalc.PNG)
 
 
-5. Посмотреть получившийся [результат]()
+5. Посмотреть получившийся [результат](https://github.com/AirNus/AirNus.github.io/blob/master/busgame/resultCalc.PNG)
 
-![none]()
+![none](https://github.com/AirNus/AirNus.github.io/blob/master/busgame/resultCalc.PNG)
